@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StackerVault Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0f172a;
+      color: #cbd5e1;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    .icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, #d97706, #facc15);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: #0f172a;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .header-text h1 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #f8fafc;
+      letter-spacing: -0.02em;
+    }
+
+    .header-text p {
+      font-size: 0.75rem;
+      color: #f59e0b;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-top: 2px;
+    }
+
+    .effective {
+      font-size: 0.75rem;
+      color: #475569;
+      margin-bottom: 2rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .summary-box {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-left: 3px solid #10b981;
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2.5rem;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    .summary-box strong {
+      color: #10b981;
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.4rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      font-size: 0.7rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #f59e0b;
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 0.5rem;
+    }
+
+    ul li {
+      color: #94a3b8;
+      font-size: 0.9rem;
+      padding: 0.25rem 0;
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: #334155;
+    }
+
+    a {
+      color: #f59e0b;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .no-collect {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 12px;
+      padding: 1rem 1.5rem;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #1e293b;
+      margin: 2rem 0;
+    }
+
+    .footer {
+      font-size: 0.75rem;
+      color: #334155;
+      text-align: center;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <div class="icon">
+        <!-- Lucide Database icon -->
+        <svg viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="9" ry="3"/>
+          <path d="M3 5v14a9 3 0 0 0 18 0V5"/>
+          <path d="M3 12a9 3 0 0 0 18 0"/>
+        </svg>
+      </div>
+      <div class="header-text">
+        <h1>StackerVault</h1>
+        <p>Privacy Policy</p>
+      </div>
+    </div>
+
+    <p class="effective">Last updated: March 29, 2026</p>
+
+    <div class="summary-box">
+      <strong>The short version</strong>
+      Your vault data never leaves your device. We have no servers, no accounts, and no access to your collection. AI scanning sends images directly from your device to Google using your own API key — the developer never sees them.
+    </div>
+
+    <section>
+      <h2>Data Storage</h2>
+      <p>All collection data — coin entries, metal weights, purchase prices, and valuations — is stored exclusively in your device's local storage (IndexedDB). This data is not backed up to any cloud service, transmitted to any server, or accessible to the developer. Android system backups are disabled for this app.</p>
+    </section>
+
+    <section>
+      <h2>Camera &amp; Images</h2>
+      <p>StackerVault requests camera permission to photograph your coins and precious metals. Photos are used solely for AI identification and are never stored on any developer server. Images are processed in memory on your device before being sent directly to the Google Gemini API.</p>
+    </section>
+
+    <section>
+      <h2>Google Gemini API</h2>
+      <p>AI scanning features require a Google Gemini API key provided by you. When you scan an asset, coin images and identification prompts are transmitted directly from your device to Google's Gemini API using your personal key. This transmission is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://ai.google.dev/terms" target="_blank" rel="noopener">Google AI Studio Terms of Service</a>. The developer has no visibility into these requests.</p>
+    </section>
+
+    <section>
+      <h2>API Key Storage</h2>
+      <p>Your Gemini API key is stored locally on your device. It is not transmitted to or stored by the developer at any time.</p>
+    </section>
+
+    <section>
+      <h2>Spot Price Data</h2>
+      <p>StackerVault fetches live precious metal spot prices from a public CDN (jsdelivr.net). No personally identifiable information is included in these requests.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>What the Developer Does Not Collect</h2>
+      <div class="no-collect">
+        <ul>
+          <li>No account or registration required</li>
+          <li>No analytics or tracking SDKs</li>
+          <li>No crash reporting services</li>
+          <li>No advertising networks</li>
+          <li>No personal information of any kind</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>StackerVault is intended for users 18 and older. We do not knowingly collect data from children under 13.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>If this policy changes, the updated version will be posted here with a new effective date. Continued use of the app constitutes acceptance of the updated policy.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>For questions about this policy, contact: <a href="mailto:worldjunksilver@proton.me">worldjunksilver@proton.me</a><br/>
+      Developer: worldjunksilver</p>
+    </section>
+
+    <div class="footer">
+      &copy; 2026 worldjunksilver &nbsp;&middot;&nbsp; StackerVault
+    </div>
+
+  </div>
+</body>
+</html>
