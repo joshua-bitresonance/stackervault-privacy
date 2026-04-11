@@ -185,31 +185,42 @@
       </div>
     </div>
 
-    <p class="effective">Last updated: March 29, 2026</p>
+    <p class="effective">Last updated: April 11, 2026</p>
 
     <div class="summary-box">
       <strong>The short version</strong>
-      Your vault data never leaves your device. We have no servers, no accounts, and no access to your collection. AI scanning sends images directly from your device to Google using your own API key — the developer never sees them.
+      Your vault data never leaves your device. We have no servers, no accounts, and no access to your collection. AI scanning and appraisal features send images and coin metadata directly from your device to Google using your own API key — the developer never sees them.
     </div>
 
     <section>
       <h2>Data Storage</h2>
-      <p>All collection data — coin entries, metal weights, purchase prices, and valuations — is stored exclusively in your device's local storage (IndexedDB). This data is not backed up to any cloud service, transmitted to any server, or accessible to the developer. Android system backups are disabled for this app.</p>
+      <p>All vault data — coin entries, metal weights, purchase prices, valuations, collection lots, and appraisal notes — is stored exclusively in your device's local storage (IndexedDB). This data is not backed up to any cloud service, transmitted to any server, or accessible to the developer. Android system backups are disabled for this app.</p>
     </section>
 
     <section>
       <h2>Camera &amp; Images</h2>
-      <p>StackerVault requests camera permission to photograph your coins and precious metals. Photos are used solely for AI identification and are never stored on any developer server. Images are processed in memory on your device before being sent directly to the Google Gemini API.</p>
+      <p>StackerVault requests camera permission to photograph your coins and precious metals. Photos are used solely for AI-assisted identification and appraisal and are never stored on any developer server. Images are processed in memory on your device before being sent directly to the Google Gemini API.</p>
     </section>
 
     <section>
       <h2>Google Gemini API</h2>
-      <p>AI scanning features require a Google Gemini API key provided by you. When you scan an asset, coin images and identification prompts are transmitted directly from your device to Google's Gemini API using your personal key. This transmission is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://ai.google.dev/terms" target="_blank" rel="noopener">Google AI Studio Terms of Service</a>. The developer has no visibility into these requests.</p>
+      <p>AI features require a Google Gemini API key provided by you. The following data is transmitted directly from your device to Google's Gemini API using your personal key:</p>
+      <ul>
+        <li>Coin or bullion photos (obverse and reverse) when scanning or requesting an appraisal</li>
+        <li>Coin metadata included in appraisal requests: name, year, country, mint, item type, grade, and metal content — no purchase price or personally identifiable information is sent</li>
+        <li>Text prompts describing the requested analysis</li>
+      </ul>
+      <p style="margin-top:0.75rem;">These transmissions are governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://ai.google.dev/terms" target="_blank" rel="noopener">Google AI Studio Terms of Service</a>. The developer has no visibility into these requests.</p>
     </section>
 
     <section>
       <h2>API Key Storage</h2>
-      <p>Your Gemini API key is stored locally on your device. It is not transmitted to or stored by the developer at any time.</p>
+      <p>Your Gemini API key is stored locally on your device using the browser's localStorage. It is never transmitted to or stored by the developer at any time.</p>
+    </section>
+
+    <section>
+      <h2>Vault Export &amp; Backup</h2>
+      <p>StackerVault allows you to export your vault as a CSV file. This export is initiated solely by you and is shared via your device's native share sheet to a destination of your choosing (e.g. email, cloud storage, files app). The developer does not receive, intercept, or have access to any exported data. Exported files do not include coin images.</p>
     </section>
 
     <section>
